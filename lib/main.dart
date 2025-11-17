@@ -26,6 +26,7 @@ import 'package:media_kit/media_kit.dart';
 import 'package:timezone/data/latest.dart' as tz;
 import 'package:window_manager/window_manager.dart';
 
+/// Application-wide constants for window sizing and configuration.
 class AppConstants {
   const AppConstants._();
 
